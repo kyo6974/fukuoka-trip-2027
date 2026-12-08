@@ -22,7 +22,7 @@ header{padding:16px 18px}h1{font-size:24px}
 .tabs button,.subtabs button{font:inherit;font-weight:750;border:1px solid #cbdcd3;border-radius:10px;background:white;color:var(--green);min-height:44px;padding:6px 2px;cursor:pointer}
 .tabs button[aria-selected=true],.subtabs button[aria-selected=true]{background:var(--green);color:white;border-color:var(--green)}
 .pane{display:none}.pane.on{display:block}.chk{display:inline-block;font-size:12px;font-weight:700;color:#8a4b00;background:#fff1dc;border-radius:6px;padding:1px 6px;margin-left:4px;vertical-align:middle}
-.subtabs{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}.subtabs button{flex:1 0 auto;padding:6px 10px;white-space:nowrap}
+.subtabs{display:grid;grid-template-columns:repeat(var(--cols,4),minmax(0,1fr));gap:6px;margin:8px 0}.subtabs button{padding:6px 4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .sub{display:none}.sub.on{display:block}
 @media(min-width:530px){nav{grid-template-columns:none}}
 </style></head><body><main><header><h1>후쿠오카 여행</h1><p>2027년 2월 21일(일)~26일(금) · 선내 1박 + 일본 숙소 4박</p></header>
@@ -68,7 +68,7 @@ header{padding:16px 18px}h1{font-size:24px}
 <p><a href="https://www.nishitetsu.jp/bus/highwaybus/rosen/yufuin/" style="color:#145540">니시테쓰 공식 요금·할인 조건</a></p>
 </section><footer><p>배 시간은 뉴카멜리아 통상 운항 기준입니다. 실제 운항과 수속 마감은 예약 내역을 확인해 주세요. <a href="https://www.camellia-line.co.jp/newcamellia/">운항사 안내</a></p><p>교통 확인 <a href="https://subway.city.fukuoka.lg.jp/topics/detail.php?id=1812">지하철 상한</a> · <a href="https://www.nishitetsu.jp/en/access/">항구·시내 버스</a> · <a href="https://www.nishitetsu.jp/bus/highwaybus/rosen/yufuin/">유후인 버스</a> · <a href="https://marine-world.jp/access/">마린월드</a> · <a href="https://mitsui-shopping-park.com/lalaport/fukuoka/access/train.html">라라포트</a></p></footer>
 </div><div class="pane" id="food"><section aria-labelledby="food-title"><h2 id="food-title">음식</h2>
-<p>1인 ¥5,000 이하 가게만 넣었다. 가격은 조회 시점 기준이라 방문 전 확인.</p>
+<p><strong>아무리 비싸도 1인 ¥5,000까지</strong>인 가게만 넣었다. 가격은 조회 시점 기준이라 방문 전 확인.</p>
 <div class="subtabs" role="tablist"><button data-sub="f-ramen" role="tab">라멘</button><button data-sub="f-curry" role="tab">카레</button><button data-sub="f-sea" role="tab">카이센동</button><button data-sub="f-yaki" role="tab">야키니쿠</button><button data-sub="f-ton" role="tab">돈테키</button><button data-sub="f-una" role="tab">장어덮밥</button><button data-sub="f-kamo" role="tab">오리소바</button><button data-sub="f-irori" role="tab">화로구이</button><button data-sub="f-bread" role="tab">빵</button></div>
 <div class="sub" id="f-ramen"><h3>라멘</h3>
 <div class="entry"><div class="time">11:00~21:00<br>화요일 휴무</div><div><p class="what">아카노렌 셋짱 라멘 텐진본점 (赤のれん 節ちゃんラーメン)</p><p class="detail">다이묘 2-6-4, 도보 7~9분. 진한 하카타 돈코쓰, 납작한 면. 약 ¥1,000. 타베로그 3.68(후기 2,607건). 2/23은 화요일이라 쉴 수 있다. 예약 불가. <a href="https://tabelog.com/fukuoka/A4001/A400103/40035496/">타베로그</a></p></div></div>
@@ -277,7 +277,7 @@ function show(id){
 }
 tabs.forEach(function(b){b.addEventListener('click',function(){history.replaceState(null,'','#'+b.dataset.tab);show(b.dataset.tab);});});
 document.querySelectorAll('.subtabs').forEach(function(g){
-  var bs=g.querySelectorAll('button');
+  var bs=g.querySelectorAll('button'),n=bs.length,rows=n<=4?1:(n<=8?2:3);g.style.setProperty('--cols',Math.ceil(n/rows));
   function pick(id){bs.forEach(function(b){var on=b.dataset.sub===id;b.setAttribute('aria-selected',on);document.getElementById(b.dataset.sub).classList.toggle('on',on);});}
   bs.forEach(function(b){b.addEventListener('click',function(){pick(b.dataset.sub);});});
   pick(bs[0].dataset.sub);
