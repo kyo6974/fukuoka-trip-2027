@@ -6,7 +6,17 @@
 main{max-width:680px;margin:auto;padding:20px 14px 32px}header{background:#123d30;color:white;padding:24px 20px;border-radius:18px}h1{font-size:clamp(26px,6vw,38px);line-height:1.22;margin:0 0 9px}p{margin:0}header p{color:#dbefe6}
 nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}nav a{display:block;text-align:center;background:white;border:1px solid #cbdcd3;border-radius:10px;padding:10px 4px;font-weight:700;text-decoration:none;color:var(--green);min-height:44px}
 section{background:white;border:1px solid #d7e3dd;border-radius:16px;padding:15px;margin:12px 0;scroll-margin-top:12px}h2{font-size:20px;margin:0 0 8px}h2 span{color:var(--green);margin-right:8px;white-space:nowrap}.entry{padding:10px 8px;border-top:1px solid #e1ebe6}.stay{background:#edf6ef;border-radius:8px;border-top-color:transparent;margin:3px 0}.time{color:var(--green);font-size:14px;font-weight:750}.what{font-weight:700}.detail,footer{color:var(--muted);font-size:14px}footer{padding:5px 8px}footer a{color:var(--green)}@media(min-width:530px){nav{grid-template-columns:repeat(6,minmax(0,1fr))}.entry{display:grid;grid-template-columns:155px minmax(0,1fr);gap:8px}}@media print{nav{display:none}body{background:white}section{break-inside:avoid}}
-.tax-jump{display:block;text-align:center;padding:10px;border-radius:10px;background:#d9ecdf;color:var(--green);font-weight:750;text-decoration:none}.tax-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;position:relative}.tax-tabs input{position:absolute;opacity:0;width:1px;height:1px}.tax-tabs label{padding:10px 4px;text-align:center;border:1px solid #cbdcd3;border-radius:8px;color:var(--green);font-weight:700;cursor:pointer}.tax-tabs input:checked+label{background:var(--green);color:white}.tax-tabs input:focus-visible+label{outline:2px solid #123d30;outline-offset:2px}.tax-panel{grid-column:1/-1;display:none}.tax-panel h3{font-size:17px;margin:12px 0 6px}.tax-panel p+p,.tax-panel li+li{margin-top:6px}.tax-panel ol,.tax-panel ul{padding-left:24px;margin:10px 0}.tax-links a{color:var(--green)}#tax-method:checked~.tax-method,#tax-shops:checked~.tax-shops{display:block}@media print{.tax-panel{display:block}}
+.tax-jump{display:block;text-align:center;padding:10px;border-radius:10px;background:#d9ecdf;color:var(--green);font-weight:750;text-decoration:none}.tax-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;position:relative}.tax-tabs>input{position:absolute;opacity:0;width:1px;height:1px}.tax-tabs>label{padding:10px 4px;text-align:center;border:1px solid #cbdcd3;border-radius:8px;color:var(--green);font-weight:700;cursor:pointer}.tax-tabs>input:checked+label{background:var(--green);color:white}.tax-tabs>input:focus-visible+label{outline:2px solid #123d30;outline-offset:2px}.tax-panel{grid-column:1/-1;display:none}.tax-panel h3{font-size:17px;margin:12px 0 6px}.tax-panel p+p,.tax-panel li+li{margin-top:6px}.tax-panel ol,.tax-panel ul{padding-left:24px;margin:10px 0}.tax-links a{color:var(--green)}#tax-method:checked~.tax-method,#tax-shops:checked~.tax-shops,#tax-calc:checked~.tax-calc{display:block}
+.tax-tabs{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+.rc-sum{margin:10px 0;padding:12px;border-radius:10px;background:var(--green);color:white;font-size:20px;font-weight:800;text-align:center}
+.rc-form{display:grid;gap:10px;margin:10px 0}.rc-form label{display:grid;gap:4px;font-size:14px;font-weight:700}
+.rc-form input[type=text],.rc-form input[type=number],.rc-form input[type=date]{font:inherit;padding:10px;border:1px solid #cbdcd3;border-radius:8px;min-height:44px;width:100%}
+.rc-form fieldset{border:1px solid #cbdcd3;border-radius:8px;padding:8px 10px}.rc-form legend{font-size:14px;font-weight:700}
+.rc-form .rc-inline{display:flex;align-items:center;gap:8px;font-weight:500;min-height:36px}
+.rc-form button,.rc-photo{font:inherit;font-weight:750;min-height:44px;border-radius:10px;border:0;background:var(--green);color:white;cursor:pointer}
+.rc-photo{display:flex!important;align-items:center;justify-content:center;background:#d9ecdf!important;color:var(--green)!important}.rc-photo input{display:none}
+.rc-item{border-top:1px solid #e1ebe6;padding:10px 0;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px}
+.rc-item .bad{color:#a03a1c;font-weight:700}.rc-item button{font:inherit;border:1px solid #cbdcd3;background:white;border-radius:8px;padding:4px 10px;color:var(--muted);min-height:36px}@media print{.tax-panel{display:block}}
 header{padding:16px 18px}h1{font-size:24px}
 .tabs{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin:10px -14px 0;padding:8px 10px;background:var(--paper);border-bottom:1px solid #cbdcd3}
 .tabs button,.subtabs button{font:inherit;font-weight:750;border:1px solid #cbdcd3;border-radius:10px;background:white;color:var(--green);min-height:44px;padding:6px 2px;cursor:pointer}
@@ -89,6 +99,7 @@ header{padding:16px 18px}h1{font-size:24px}
 <div class="tax-tabs">
 <input type="radio" name="tax-panel" id="tax-method" checked><label for="tax-method">면세 받는 방법</label>
 <input type="radio" name="tax-panel" id="tax-shops"><label for="tax-shops">면세점</label>
+<input type="radio" name="tax-panel" id="tax-calc"><label for="tax-calc">환급 계산</label>
 <div class="tax-panel tax-method">
 <h3>2/26 하카타항에서 일본 소비세 환급</h3>
 <p>2026년 11월 1일부터 일본 시내 Tax-Free 매장에서는 세금을 포함해 결제하고, 출국할 때 세관 확인을 받은 뒤 환급받아요.</p>
@@ -121,6 +132,25 @@ header{padding:16px 18px}h1{font-size:24px}
 <p class="detail">터미널·면세점 협회에 공개된 취급 예시예요. 브랜드별 상품과 재고는 방문일에 달라질 수 있어요.</p>
 <p class="tax-links"><a href="https://hakataport.com/facillity-dfs/">하카타항 면세점 공식 안내</a> · <a href="https://www.dfsa.jp/shop36/">취급 브랜드 안내</a></p>
 </div>
+<div class="tax-panel tax-calc">
+<h3>영수증 환급 계산</h3>
+<p class="detail">음식 8%, 물건 10%. 같은 가게·같은 날 세전 합계 ¥5,000 이상만 대상. 이 휴대폰에만 저장된다.</p>
+<div class="rc-sum" id="rc-sum">환급 예상 ¥0</div>
+<form id="rc-form" class="rc-form">
+<label class="rc-photo">영수증 사진으로 채우기<input type="file" id="rc-file" accept="image/*" capture="environment"></label>
+<p class="detail" id="rc-ocr" aria-live="polite"></p>
+<label>날짜<input type="date" id="rc-date" min="2027-02-21" max="2027-02-26" required></label>
+<label>가게 이름<input type="text" id="rc-store" placeholder="예: 돈키호테 텐진" required></label>
+<label>음식 (8%) 금액 ¥<input type="number" id="rc-a8" inputmode="numeric" min="0" step="1" placeholder="0"></label>
+<label>물건 (10%) 금액 ¥<input type="number" id="rc-a10" inputmode="numeric" min="0" step="1" placeholder="0"></label>
+<fieldset><legend>입력한 금액은</legend>
+<label class="rc-inline"><input type="radio" name="rc-mode" value="incl" checked> 세금 포함 (보통 이것)</label>
+<label class="rc-inline"><input type="radio" name="rc-mode" value="excl"> 세전</label></fieldset>
+<button type="submit">영수증 추가</button>
+</form>
+<div id="rc-list"></div>
+<p class="detail">사진 인식은 틀릴 수 있다. 추가하기 전에 금액을 영수증과 비교한다. 실제 환급은 가게·환급업체 수수료를 뺀 금액이다.</p>
+</div>
 </div>
 </section></div><div class="pane" id="eungyo"><section aria-labelledby="smoke-title"><h2 id="smoke-title">김은교 전용 · 담배</h2>
 <p>두 항구 면세점 모두 담배를 판다. 보루(10갑) 단위로 판다.</p>
@@ -147,5 +177,57 @@ document.querySelectorAll('.subtabs').forEach(function(g){
   pick(bs[0].dataset.sub);
 });
 show(location.hash.slice(1));
+})();
+(function(){
+var KEY='fk-receipts',$=function(id){return document.getElementById(id)};
+var list=[];try{list=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
+function save(){try{localStorage.setItem(KEY,JSON.stringify(list))}catch(e){}}
+function yen(n){return '¥'+Math.round(n).toLocaleString('ja-JP')}
+function pre(r){var f=r.mode==='incl';return{p8:f?Math.round(r.a8*100/108):r.a8,p10:f?Math.round(r.a10*10/11):r.a10}}
+function norm(s){return s.replace(/\s+/g,'').toLowerCase()}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function render(){
+  var g={};list.forEach(function(r){var k=r.date+'|'+norm(r.store),p=pre(r);g[k]=(g[k]||0)+p.p8+p.p10;});
+  var total=0,h='';
+  list.slice().sort(function(a,b){return a.date<b.date?-1:1}).forEach(function(r){
+    var p=pre(r),ref=p.p8*0.08+p.p10*0.1,ok=g[r.date+'|'+norm(r.store)]>=5000;if(ok)total+=ref;
+    h+='<div class="rc-item"><div><b>'+esc(r.store)+'</b> · '+r.date.slice(5).replace('-','/')+'<br><span class="detail">세전 '+yen(p.p8+p.p10)+' (음식 '+yen(p.p8)+' · 물건 '+yen(p.p10)+')</span><br>'+(ok?'환급 '+yen(ref):'<span class="bad">대상 아님: 같은 가게·같은 날 세전 ¥5,000 미만</span>')+'</div><button type="button" data-del="'+r.id+'">삭제</button></div>';
+  });
+  $('rc-list').innerHTML=h;$('rc-sum').textContent='환급 예상 '+yen(total)+' · '+list.length+'건';
+}
+$('rc-list').addEventListener('click',function(e){var id=e.target.getAttribute('data-del');if(id&&confirm('이 영수증을 삭제할까요?')){list=list.filter(function(r){return String(r.id)!==id});save();render();}});
+$('rc-form').addEventListener('submit',function(e){
+  e.preventDefault();var a8=+$('rc-a8').value||0,a10=+$('rc-a10').value||0;
+  if(!a8&&!a10){alert('금액을 하나 이상 입력하세요.');return}
+  list.push({id:Date.now(),date:$('rc-date').value,store:$('rc-store').value.trim(),a8:a8,a10:a10,mode:document.querySelector('input[name=rc-mode]:checked').value});
+  save();render();$('rc-a8').value='';$('rc-a10').value='';$('rc-store').value='';$('rc-ocr').textContent='추가했어요.';
+});
+function num(s){var m=s.replace(/[,，.]/g,'').match(/\d{2,7}/g);return m?m.map(Number):[]}
+function parse(t){
+  var r={a8:0,a10:0},lines=t.split(/\n/);
+  lines.forEach(function(l){
+    var s=l.replace(/\s/g,'').replace(/[OoＯ]/g,'0').replace(/[％]/g,'%');
+    var n=num(s.replace(/1?0%|8%/,'')).filter(function(v){return v>=50});if(!n.length)return;
+    if(/10%|1%対|10%対/.test(s)&&!r.a10)r.a10=n[0];else if(/(^|[^0-9])8%/.test(s)&&!r.a8)r.a8=n[0];
+  });
+  if(!r.a8&&!r.a10){lines.forEach(function(l){if(!r.a10&&/合計|合言十|計/.test(l)){var n=num(l).filter(function(v){return v>=50});if(n.length)r.a10=n[n.length-1];}});}
+  var d=t.match(/20(\d{2})[年\/.\-](\d{1,2})[月\/.\-](\d{1,2})/);
+  if(d&&d[1]==='27'){r.date='2027-'+('0'+d[2]).slice(-2)+'-'+('0'+d[3]).slice(-2)}
+  return r;
+}
+var tess=null;
+function loadTess(){return tess||(tess=new Promise(function(ok,no){var s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js';s.onload=function(){ok(window.Tesseract)};s.onerror=no;document.head.appendChild(s);}))}
+$('rc-file').addEventListener('change',function(){
+  var f=this.files[0];if(!f)return;var msg=$('rc-ocr');msg.textContent='영수증을 읽는 중… (처음에는 30초 이상 걸릴 수 있어요)';
+  loadTess().then(function(T){return T.recognize(f,'jpn+eng')}).then(function(res){
+    var r=parse(res.data.text||'');
+    if(r.a8)$('rc-a8').value=r.a8;if(r.a10)$('rc-a10').value=r.a10;if(r.date)$('rc-date').value=r.date;
+    document.querySelector('input[name=rc-mode][value=incl]').checked=true;
+    msg.textContent=(r.a8||r.a10)?'읽은 금액을 채웠어요. 영수증과 비교한 뒤 추가하세요.':'금액을 찾지 못했어요. 직접 입력하세요.';
+  }).catch(function(){msg.textContent='사진을 읽지 못했어요. 직접 입력하세요.'});
+  this.value='';
+});
+if(!$('rc-date').value)$('rc-date').value='2027-02-22';
+render();
 })();
 </script></body></html>
