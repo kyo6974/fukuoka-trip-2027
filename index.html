@@ -8,7 +8,7 @@ nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14
 section{background:white;border:1px solid #d7e3dd;border-radius:16px;padding:15px;margin:12px 0;scroll-margin-top:12px}h2{font-size:20px;margin:0 0 8px}h2 span{color:var(--green);margin-right:8px;white-space:nowrap}.entry{padding:10px 8px;border-top:1px solid #e1ebe6}.stay{background:#edf6ef;border-radius:8px;border-top-color:transparent;margin:3px 0}.time{color:var(--green);font-size:14px;font-weight:750}.what{font-weight:700}.detail,footer{color:var(--muted);font-size:14px}footer{padding:5px 8px}footer a{color:var(--green)}@media(min-width:530px){nav{grid-template-columns:repeat(6,minmax(0,1fr))}.entry{display:grid;grid-template-columns:155px minmax(0,1fr);gap:8px}}@media print{nav{display:none}body{background:white}section{break-inside:avoid}}
 .tax-jump{display:block;text-align:center;padding:10px;border-radius:10px;background:#d9ecdf;color:var(--green);font-weight:750;text-decoration:none}.tax-tabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;position:relative}.tax-tabs input{position:absolute;opacity:0;width:1px;height:1px}.tax-tabs label{padding:10px 4px;text-align:center;border:1px solid #cbdcd3;border-radius:8px;color:var(--green);font-weight:700;cursor:pointer}.tax-tabs input:checked+label{background:var(--green);color:white}.tax-tabs input:focus-visible+label{outline:2px solid #123d30;outline-offset:2px}.tax-panel{grid-column:1/-1;display:none}.tax-panel h3{font-size:17px;margin:12px 0 6px}.tax-panel p+p,.tax-panel li+li{margin-top:6px}.tax-panel ol,.tax-panel ul{padding-left:24px;margin:10px 0}.tax-links a{color:var(--green)}#tax-method:checked~.tax-method,#tax-shops:checked~.tax-shops{display:block}@media print{.tax-panel{display:block}}
 header{padding:16px 18px}h1{font-size:24px}
-.tabs{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px;margin:10px -14px 0;padding:8px 10px;background:var(--paper);border-bottom:1px solid #cbdcd3}
+.tabs{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:4px;margin:10px -14px 0;padding:8px 10px;background:var(--paper);border-bottom:1px solid #cbdcd3}
 .tabs button,.subtabs button{font:inherit;font-weight:750;border:1px solid #cbdcd3;border-radius:10px;background:white;color:var(--green);min-height:44px;padding:6px 2px;cursor:pointer}
 .tabs button[aria-selected=true],.subtabs button[aria-selected=true]{background:var(--green);color:white;border-color:var(--green)}
 .pane{display:none}.pane.on{display:block}
@@ -16,7 +16,7 @@ header{padding:16px 18px}h1{font-size:24px}
 .sub{display:none}.sub.on{display:block}
 @media(min-width:530px){nav{grid-template-columns:none}}
 </style></head><body><main><header><h1>후쿠오카 여행</h1><p>2027년 2월 21일(일)~26일(금) · 선내 1박 + 일본 숙소 4박</p></header>
-<div class="tabs" role="tablist"><button data-tab="plan" role="tab">일정</button><button data-tab="move" role="tab">교통</button><button data-tab="food" role="tab">음식</button><button data-tab="tax" role="tab">면세</button><button data-tab="deal" role="tab">최저가</button></div>
+<div class="tabs" role="tablist"><button data-tab="plan" role="tab">일정</button><button data-tab="move" role="tab">교통</button><button data-tab="food" role="tab">음식</button><button data-tab="tax" role="tab">면세</button><button data-tab="deal" role="tab">최저가</button><button data-tab="eungyo" role="tab">김은교<br>전용</button></div>
 <div class="pane" id="plan">
 <div class="subtabs" role="tablist"><button data-sub="day-21" role="tab">21 일</button><button data-sub="day-22" role="tab">22 월</button><button data-sub="day-23" role="tab">23 화</button><button data-sub="day-24" role="tab">24 수</button><button data-sub="day-25" role="tab">25 목</button><button data-sub="day-26" role="tab">26 금</button></div>
 <section class="sub" id="day-21"><h2><span>2/21 일</span>부산 출발</h2>
@@ -102,6 +102,15 @@ header{padding:16px 18px}h1{font-size:24px}
 <p class="tax-links"><a href="https://www.customs.go.jp/kaigairyoko/taxrefund/map.htm">일본 세관 단말기 지도</a> · <a href="https://www.taxfree.jp/ja/temporary-return/customs/hakata-port/">하카타항 위치 안내</a> · <a href="https://www.mlit.go.jp/kankocho/tax-free/page01_000001_00021.html">일본 관광청 환급 안내</a></p>
 </div>
 <div class="tax-panel tax-shops">
+<h3>2/21 부산항 국제여객터미널</h3>
+<p><strong>3층 출국장에 부산면세점 부산항점</strong>이 있어요. 공식 안내는 <strong>07:00~20:00</strong>이며, 출국 당일 보안검색·출국심사를 마친 뒤 여권과 승선권으로 매장에서 구매할 수 있어요. 부산항점 현장 판매는 사전 구매가 불가해요.</p>
+<ul>
+<li><strong>취급 품목</strong> 향수, 국산·수입 화장품, 주류 등 12개 제품군, 약 230개 브랜드 (2017년 개장 발표 기준)</li>
+<li><strong>매장 구성</strong> 화장품 매장, 주류 매장</li>
+</ul>
+<p class="detail">브랜드 이름별 최신 목록은 공개된 곳을 찾지 못했어요. 부산면세점 051-460-1950으로 확인하세요.</p>
+<p>3층에는 온라인 등에서 미리 산 면세품을 받는 별도 인도장도 있어요. 주문 전에 부산항 인도가 가능한지 해당 면세점에서 확인하세요.</p>
+<p class="tax-links"><a href="https://www.busandf.com/service/bpa">부산항점 이용 안내</a> · <a href="https://www.busandf.com/service/store">매장 안내</a> · <a href="https://www.busanpa.com/bpt/index.bpa?menuCd=DOM_000000401011002000">부산항 3층 시설 안내</a></p>
 <h3>2/26 하카타항 국제터미널</h3>
 <p><strong>2층 출국 심사 통과 후</strong> 이용할 수 있어요. 영업은 출국 심사 시작부터 선박 출항까지예요.</p>
 <ul>
@@ -111,12 +120,16 @@ header{padding:16px 18px}h1{font-size:24px}
 </ul>
 <p class="detail">터미널·면세점 협회에 공개된 취급 예시예요. 브랜드별 상품과 재고는 방문일에 달라질 수 있어요.</p>
 <p class="tax-links"><a href="https://hakataport.com/facillity-dfs/">하카타항 면세점 공식 안내</a> · <a href="https://www.dfsa.jp/shop36/">취급 브랜드 안내</a></p>
-<h3>2/21 부산항 국제여객터미널</h3>
-<p><strong>3층 출국장에 부산면세점 부산항점</strong>이 있어요. 공식 안내는 <strong>07:00~20:00</strong>이며, 출국 당일 보안검색·출국심사를 마친 뒤 여권과 승선권으로 매장에서 구매할 수 있어요. 부산항점 현장 판매는 사전 구매가 불가해요.</p>
-<p>3층에는 온라인 등에서 미리 산 면세품을 받는 별도 인도장도 있어요. 주문 전에 부산항 인도가 가능한지 해당 면세점에서 확인하세요.</p>
-<p class="tax-links"><a href="https://www.busandf.com/service/bpa">부산항점 이용 안내</a> · <a href="https://www.busanpa.com/bpt/index.bpa?menuCd=DOM_000000401011002000">부산항 3층 시설 안내</a></p>
 </div>
 </div>
+</section></div><div class="pane" id="eungyo"><section aria-labelledby="smoke-title"><h2 id="smoke-title">김은교 전용 · 담배</h2>
+<p>두 항구 면세점 모두 담배를 판다. 보루(10갑) 단위로 판다.</p>
+<div class="entry"><div class="time">2/21 부산항</div><div><p class="what">부산면세점 부산항점 (3층 출국장)</p><p class="detail">부산항점의 담배 브랜드 목록은 공개된 곳이 없다. 한국 출국 면세점은 보통 에쎄, 던힐, 말보로, 레종, 보헴, 메비우스, 아이코스 테리아 같은 국산·수입 담배를 둔다. 정확한 재고는 051-460-1950으로 확인.</p></div></div>
+<div class="entry"><div class="time">2/26 하카타항</div><div><p class="what">하카타항 국제터미널 면세점 (2층 출국장)</p><p class="detail">공식 안내 목록: 메비우스, 세븐스타, 피아니시모, 미네(峰), 윈스턴 캐스터·캐빈, 에쎄, 카멜, 켄트, 던힐, 내추럴 아메리칸 스피릿, 팔리아멘트, 말보로, 라크, 아이코스 테리아, 글로, 플룸테크. 약 2년 전 안내라 바뀌었을 수 있다. 터미널 092-282-4871. <a href="https://hakataport.com/facillity-dfs/">공식 안내</a></p></div></div>
+<h3>들고 갈 수 있는 양 (1인, 20세 이상)</h3>
+<div class="entry"><div class="time">일본 입국</div><div><p>궐련 <strong>200개비(1보루)</strong>까지 면세. 가열식만이면 10갑. 넘으면 세금을 낸다. 부산항에서 사서 들고 갈 때 적용. <a href="https://www.customs.go.jp/kaigairyoko/menzei.htm">일본 세관</a></p></div></div>
+<div class="entry"><div class="time">한국 입국</div><div><p>궐련 <strong>200개비(1보루)</strong>까지 면세. 하카타항에서 산 담배에 적용. 넘으면 신고하고 세금을 낸다.</p></div></div>
+<p class="detail">부산항에서 산 1보루를 일본에 다 두고 오지 않으면, 귀국 때 하카타항 담배와 합쳐서 계산된다.</p>
 </section></div></main>
 <script>
 (function(){
